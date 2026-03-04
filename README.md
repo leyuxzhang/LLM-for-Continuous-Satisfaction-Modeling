@@ -2,7 +2,7 @@ Currently, this repository contains the exact prompt template used for our zero-
 
 * **`prompt.yaml`**: The complete, highly constrained French-language prompt. This file details the exact instructions provided to the LLMs, including:
     * The conversational expert persona instructions.
-    * The definition of satisfaction via goal attainment.
+    * The definition of satisfaction.
     * The strict numeric mapping rules (float $\in [0,1]$ to affective ranges like severe frustration).
     * Constraints enforcing smooth temporal transitions and forbidding explanatory text.
 
