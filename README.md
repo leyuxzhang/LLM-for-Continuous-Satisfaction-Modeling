@@ -1,6 +1,6 @@
 Currently, this repository contains the exact prompt template used for our zero-shot LLM framework:
 
-* **`prompt.yaml`**: The complete, highly constrained French-language prompt. This file details the exact instructions provided to the LLMs (Qwen, Mistral, Llama), including:
+* **`prompt.yaml`**: The complete, highly constrained French-language prompt. This file details the exact instructions provided to the LLMs, including:
     * The conversational expert persona instructions.
     * The definition of satisfaction via goal attainment.
     * The strict numeric mapping rules (float $\in [0,1]$ to affective ranges like severe frustration).
