@@ -36,5 +36,5 @@ prompts:
       Répondez avec la valeur de satisfaction continue entre **0.0 et 1.0** pour ce moment de la conversation.
 
       {PAST_CONTEXT}
-      Transcript : {CURRENT_TRANSCRIPT}
+      {CURRENT_TRANSCRIPT}
       Satisfaction : Quelle est votre estimation de la satisfaction à ce moment de la conversation ? Répondez en une seule valeur numérique entre 0.0 et 1.0 :
